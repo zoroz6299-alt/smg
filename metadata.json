@@ -1,0 +1,8 @@
+{
+  "name": "S M Garments Sheet",
+  "description": "Bilingual sheet manager and print-ready system for S M Garments invoices and summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
